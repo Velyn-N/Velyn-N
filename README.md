@@ -1,16 +1,23 @@
-## Hi there 👋
+<span align="center">
 
-<!--
-**Velyn-N/Velyn-N** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Nils
 
-Here are some ideas to get you started:
+### I'm a Full-Stack Developer from Germany
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+&nbsp;
+
+### I love working with...
+
+☕ **Java**, especially ⚛️ **Quarkus** and ✈️ **PaperMC**
+
+🌐 **JavaScript**
+
+💚 **Vue.js** and **Nuxt**
+
+🐧 **Linux** and 🐋 **Docker**
+
+&nbsp;
+
+![My most used Languages](https://github-readme-stats.vercel.app/api/top-langs?username=velyn-n&show_icons=true&locale=en&layout=compact&theme=vue-dark)
+
+</span>
